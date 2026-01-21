@@ -1,0 +1,21 @@
+# Enforce LF line endings for text files
+* text=auto eol=lf
+
+# Explicitly set common source file types to LF
+*.ts eol=lf
+*.tsx eol=lf
+*.js eol=lf
+*.jsx eol=lf
+*.json eol=lf
+*.css eol=lf
+*.html eol=lf
+*.md eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.webp binary
+*.svg binary
